@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "question": "日本で一番高い山は？",
+        "correct": "富士山",
+        "wrong": "北岳",
+        "explanation": "日本で一番高い山は富士山で、標高は3776メートルです。",
+        "time": 4
+    },
+    {
+        "id": 2,
+        "question": "1+1は？",
+        "correct": "2",
+        "wrong": "3",
+        "explanation": "ペアノの公理より、1+1は2です。",
+        "time": 3
+    },
+    {
+        "id": 3,
+        "question": "地球の自転周期は？",
+        "correct": "24時間",
+        "wrong": "12時間",
+        "explanation": "地球は約24時間で自転します。",
+        "time": 5
+    },
+    {
+        "id": 4,
+        "question": "水の沸点は？",
+        "correct": "100度",
+        "wrong": "0度",
+        "explanation": "標準大気圧下での水の沸点は100度です。",
+        "time": 4
+    },
+    {
+        "id": 5,
+        "question": "太陽系で一番大きい惑星は？",
+        "correct": "木星",
+        "wrong": "太陽",
+        "explanation": "太陽系で一番大きい惑星は木星で、直径は約142,984 kmです。",
+        "time": 6
+    }
+]
