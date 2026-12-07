@@ -38,5 +38,13 @@
         "wrong": "太陽",
         "explanation": "太陽系で一番大きい惑星は木星で、直径は約142,984 kmです。",
         "time": 6
+    },
+    {
+        "id": 6,
+        "question": "日本の首都は？",
+        "correct": "東京",
+        "wrong": "大阪",
+        "explanation": "日本の首都は東京です。",
+        "time": 3
     }
 ]

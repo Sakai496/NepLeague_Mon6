@@ -1,6 +1,6 @@
 {
     // VSCodeが仮想環境（.venv）を自動検知・選択するための設定（Mac/Win両対応）
-    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+    // "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
     "python.analysis.autoImportCompletions": true,
 
     // Mac(LF)とWindows(CRLF)での改行コード差異を解消
